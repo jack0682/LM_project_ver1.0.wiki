@@ -2,7 +2,7 @@
 
 ## 개요
 
-**DDQN (Double Deep Q-Network)**은 강화학습에서 Q-learning을 깊은 신경망으로 확장한 DQN의 개선된 버전으로, **과대평가 편향(overestimation bias)** 문제를 해결하기 위해 개발되었습니다.
+**DDQN (Double Deep Q-Network)** 은 강화학습에서 Q-learning을 깊은 신경망으로 확장한 DQN의 개선된 버전으로, **과대평가 편향(overestimation bias)** 문제를 해결하기 위해 개발되었습니다.
 
 - **발표년도**: 2015년 (DeepMind)
 - **핵심 아이디어**: 행동 선택과 가치 평가를 분리하여 Q값 과대평가 방지
